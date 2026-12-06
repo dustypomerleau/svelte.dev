@@ -10,10 +10,10 @@
     "yyx990803"
   ],
   "homepage": "https://vitest.dev",
-  "version": "4.1.11",
-  "downloads": 92661384,
+  "version": "5.1.2",
+  "downloads": 199262790,
   "github_stars": 15942,
-  "updated": "2026-08-18T14:27:07.240Z",
+  "updated": "2026-11-25T11:52:10.118Z",
   "svelte_range": "^3.0.0 || ^4.0.0 || ^5.0.0",
   "typescript": true,
   "runes": false,
