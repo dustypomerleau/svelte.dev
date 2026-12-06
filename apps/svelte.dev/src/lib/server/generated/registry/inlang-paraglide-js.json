@@ -1,16 +1,15 @@
 {
   "name": "@inlang/paraglide-js",
   "npm_description": "[![NPM Downloads](https://img.shields.io/npm/dw/%40inlang%2Fparaglide-js?logo=npm&logoColor=red&label=npm%20downloads)](https://www.npmjs.com/package/@inlang/paraglide-js) [![GitHub Issues](https://img.shields.io/github/issues-closed/opral/paraglide-js?lo",
-  "repo_url": "https://github.com/opral/paraglide-js",
+  "repo_url": "https://github.com/generaltranslation/paraglide-js",
   "authors": [
-    "samuelstroschein",
-    "inlangbot"
+    "ernest-general-translation"
   ],
   "homepage": "https://paraglidejs.com",
-  "version": "2.24.1",
-  "downloads": 485619,
-  "github_stars": 650,
-  "updated": "2026-08-15T18:23:47.722Z",
+  "version": "3.5.0",
+  "downloads": 1350570,
+  "github_stars": 830,
+  "updated": "2026-12-05T05:39:52.613Z",
   "typescript": true,
   "runes": false,
   "last_rune_check_version": "2.0.11"
